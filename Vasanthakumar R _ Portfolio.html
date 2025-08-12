@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<!-- saved from url=(0068)file:///C:/Users/DELL/Downloads/4%20th%20sem/personalport.html#about -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vasanthakumar R | Portfolio</title>
+  <link href="./Vasanthakumar R _ Portfolio_files/css2" rel="stylesheet">
+  <link href="./Vasanthakumar R _ Portfolio_files/bootstrap.min.css" rel="stylesheet">
+  <link href="./Vasanthakumar R _ Portfolio_files/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      color: #fff;
+      background-color: #001f3d;
+      margin: 0;
+      padding: 0;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    nav {
+      background-color: rgba(0, 0, 0, 0.7);
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 10;
+    }
+
+    .navbar {
+      padding: 15px;
+    }
+
+    .navbar-nav .nav-item .nav-link {
+      color: #fff;
+      font-weight: 600;
+      font-size: 1.1rem;
+    }
+
+    .navbar-nav .nav-item .nav-link:hover {
+      color: #4fa3f7;
+    }
+
+    header {
+      background: url('hero-image.jpg') center center/cover no-repeat;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      will-change: transform;
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      font-weight: 600;
+    }
+
+    header p {
+      font-size: 1.5rem;
+      font-weight: 300;
+    }
+
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      margin: 20px 0;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .profile-img:hover {
+      transform: rotateY(20deg) rotateX(20deg);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    section {
+      will-change: transform;
+    }
+
+    #about, #contact {
+      background-color: #1d1d1d;
+      padding: 60px 0;
+    }
+
+    #skills {
+      background-color: #2a2a2a;
+      padding: 60px 0;
+    }
+
+    #projects {
+      background-color: #121212;
+      padding: 60px 0;
+    }
+
+    #about h2, #skills h2, #projects h2, #contact h2 {
+      font-size: 2rem;
+      font-weight: 600;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    #about p {
+      font-size: 1.2rem;
+      line-height: 1.6;
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .skills-list {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .skills-list li {
+      background-color: #4fa3f7;
+      color: #fff;
+      padding: 15px;
+      margin: 10px;
+      border-radius: 5px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .skills-progress {
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .progress-bar {
+      height: 30px;
+      margin: 15px 0;
+      background-color: #444;
+      border-radius: 5px;
+      overflow: hidden;
+    }
+
+    .progress {
+      height: 100%;
+      text-align: center;
+      line-height: 30px;
+      font-weight: bold;
+      transition: width 1s ease-in-out;
+      color: #0b0b0b77;
+    }
+
+    .project-card {
+      background-color: #2a2a2a;
+      border-radius: 8px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .project-card .card-body {
+      padding: 20px;
+    }
+
+    .project-card .card-body h5 {
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+
+    .project-card .card-body p {
+      font-size: 1rem;
+      color: #bbb;
+    }
+
+    .contact-form input, .contact-form textarea {
+      background-color: #333;
+      color: #fff;
+      border: 1px solid #444;
+      border-radius: 5px;
+      padding: 15px;
+      margin-bottom: 20px;
+      width: 100%;
+    }
+
+    .contact-form button {
+      background-color: #4fa3f7;
+      color: #fff;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .contact-form button:hover {
+      background-color: #2a5298;
+    }
+
+    footer {
+      background-color: #121212;
+      color: #fff;
+      text-align: center;
+      padding: 30px 0;
+    }
+
+    footer a {
+      color: #fff;
+      font-size: 1.5rem;
+      margin: 0 15px;
+      transition: color 0.3s ease;
+    }
+
+    footer a:hover {
+      color: #4fa3f7;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="file:///C:/Users/DELL/Downloads/4%20th%20sem/personalport.html#">Vasanthakumar</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="file:///C:/Users/DELL/Downloads/4%20th%20sem/personalport.html#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="file:///C:/Users/DELL/Downloads/4%20th%20sem/personalport.html#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="file:///C:/Users/DELL/Downloads/4%20th%20sem/personalport.html#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="file:///C:/Users/DELL/Downloads/4%20th%20sem/personalport.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header style="transform: perspective(1000px) translateZ(0px); transition: transform 0.3s ease-out;">
+    <div class="container text-center">
+      <img src="./Vasanthakumar R _ Portfolio_files/WhatsApp Image 2024-11-29 at 22.06.10_ff0e5369.jpg" alt="Vasanthakumar" class="profile-img">
+      <h1>Hi, I'm Vasanthakumar R</h1>
+      <p>Web Developer | IT Student | Programmer</p>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" style="transform: perspective(1000px) translateZ(0px); transition: transform 0.3s ease-out;">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>I am a passionate IT student with an interest in web development and software engineering. I am always eager to learn new technologies and improve my skills in various programming languages.</p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" style="transform: perspective(1000px) translateZ(0px); transition: transform 0.3s ease-out;">
+    <div class="container">
+      <h2>My Skills</h2>
+      <div class="skills-progress">
+        <div><h4>Java</h4><div class="progress-bar"><div class="progress" style="width: 80%;">90%</div></div></div>
+        <div><h4>Python</h4><div class="progress-bar"><div class="progress" style="width: 85%;">85%</div></div></div>
+        <div><h4>Database management</h4><div class="progress-bar"><div class="progress" style="width: 75%;">75%</div></div></div>
+        <div><h4>C++</h4><div class="progress-bar"><div class="progress" style="width: 50%;">80%</div></div></div>
+        <div><h4>HTML &amp; CSS</h4><div class="progress-bar"><div class="progress" style="width: 75%;">95%</div></div></div>
+        <div><h4>C</h4><div class="progress-bar"><div class="progress" style="width: 65%;">70%</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" style="transform: perspective(1000px) translateZ(0px); transition: transform 0.3s ease-out;">
+    <div class="container">
+      <h2>My Projects</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="project-card">
+            <img src="./Vasanthakumar R _ Portfolio_files/web.png" alt="Project 1">
+            <div class="card-body">
+              <h5>Project 1</h5>
+              <p>A full-stack web application built using React and Node.js.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="project-card">
+            <img src="./Vasanthakumar R _ Portfolio_files/embedded.jpeg" alt="Project 2">
+            <div class="card-body">
+              <h5>Project 2</h5>
+              <p>An embedded system project built with Arduino and sensors.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" style="transform: perspective(1000px) translateZ(0px); transition: transform 0.3s ease-out;">
+    <div class="container">
+      <h2>Contact Me</h2>
+      <form class="contact-form">
+        <input type="text" class="form-control" placeholder="Your Name" required="">
+        <input type="email" class="form-control" placeholder="Your Email" required="">
+        <textarea class="form-control" rows="4" placeholder="Your Message" required=""></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Vasanthakumar R. All rights reserved.</p>
+    <a href="https://github.com/yourusername" target="_blank"><i class="bi bi-github"></i></a>
+    <a href="https://www.linkedin.com/in/vasanthakumar-r-085996292" target="_blank"><i class="bi bi-linkedin"></i></a>
+    <a href="mailto:vasaraja66@gmail.com"><i class="bi bi-envelope"></i></a>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="./Vasanthakumar R _ Portfolio_files/bootstrap.bundle.min.js.download"></script>
+
+  <!-- Scroll 3D Effect Script -->
+  <script>
+    document.addEventListener('scroll', () => {
+      const sections = document.querySelectorAll('section, header');
+      const scrollY = window.scrollY;
+      sections.forEach((section) => {
+        const offsetTop = section.offsetTop;
+        const distance = scrollY - offsetTop;
+        section.style.transform = `perspective(1000px) translateZ(${Math.min(distance * -0.1, 0)}px)`;
+        section.style.transition = 'transform 0.3s ease-out';
+      });
+    });
+  </script>
+
+
+</body></html>
